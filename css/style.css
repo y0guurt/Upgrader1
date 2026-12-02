@@ -60,3 +60,6 @@ img[src$=".webp"] {
 .cart-thumb img[src$=".webp"], .search-suggestions__thumb img[src$=".webp"] {
   filter: drop-shadow(0 0 1px rgba(37,255,15,.95)) drop-shadow(0 0 3px rgba(25,255,0,.72));
 }
+
+/* Image loading fix */
+.product-card__media [hidden]{display:none!important}
