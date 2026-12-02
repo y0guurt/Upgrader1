@@ -53,12 +53,12 @@
 .site-header__top .logo__mark{position:absolute;left:0;top:0;margin-right:0}
 .site-header__top .logo small{padding-left:0;margin-left:0}
 
-/* Product image shadow without bright green core. */
+/* Subtle dark-green product image halo. */
 img[src$=".webp"] {
-  filter: drop-shadow(0 0 2px rgba(10,20,12,.55)) drop-shadow(0 0 8px rgba(26,54,30,.30));
+  filter: drop-shadow(0 0 2px rgba(29,91,36,.65)) drop-shadow(0 0 7px rgba(24,105,34,.38));
 }
 .cart-thumb img[src$=".webp"], .search-suggestions__thumb img[src$=".webp"] {
-  filter: drop-shadow(0 0 1px rgba(10,20,12,.45)) drop-shadow(0 0 4px rgba(26,54,30,.22));
+  filter: drop-shadow(0 0 1px rgba(29,91,36,.55)) drop-shadow(0 0 4px rgba(24,105,34,.28));
 }
 
 /* Image loading fix */
