@@ -53,12 +53,12 @@
 .site-header__top .logo__mark{position:absolute;left:0;top:0;margin-right:0}
 .site-header__top .logo small{padding-left:0;margin-left:0}
 
-/* Brighter green product halo: shared by all catalog and thumbnail views. */
+/* Product image shadow without bright green core. */
 img[src$=".webp"] {
-  filter: drop-shadow(0 0 2px rgba(32,220,15,.80)) drop-shadow(0 0 5px rgba(22,210,0,.60)) drop-shadow(0 0 10px rgba(20,190,0,.30));
+  filter: drop-shadow(0 0 2px rgba(10,20,12,.55)) drop-shadow(0 0 8px rgba(26,54,30,.30));
 }
 .cart-thumb img[src$=".webp"], .search-suggestions__thumb img[src$=".webp"] {
-  filter: drop-shadow(0 0 1px rgba(32,220,15,.80)) drop-shadow(0 0 3px rgba(22,210,0,.56));
+  filter: drop-shadow(0 0 1px rgba(10,20,12,.45)) drop-shadow(0 0 4px rgba(26,54,30,.22));
 }
 
 /* Image loading fix */
