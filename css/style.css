@@ -63,3 +63,9 @@ img[src$=".webp"] {
 
 /* Image loading fix */
 .product-card__media [hidden]{display:none!important}
+
+/* Embedded map panel */
+.map-frame{display:block;width:100%;max-width:100%;height:330px;border:1px solid var(--line);border-radius:12px;background:#111710;}
+.map-frame[hidden]{display:none!important}
+#delivery-fields{min-inline-size:0}
+@media(max-width:650px){.map-frame{height:260px}}
