@@ -52,3 +52,11 @@
 .site-header__top .logo{position:relative;padding-left:1.15em}
 .site-header__top .logo__mark{position:absolute;left:0;top:0;margin-right:0}
 .site-header__top .logo small{padding-left:0;margin-left:0}
+
+/* Brighter green product halo: shared by all catalog and thumbnail views. */
+img[src$=".webp"] {
+  filter: drop-shadow(0 0 2px rgba(37,255,15,.95)) drop-shadow(0 0 5px rgba(25,255,0,.76)) drop-shadow(0 0 10px rgba(24,235,0,.40));
+}
+.cart-thumb img[src$=".webp"], .search-suggestions__thumb img[src$=".webp"] {
+  filter: drop-shadow(0 0 1px rgba(37,255,15,.95)) drop-shadow(0 0 3px rgba(25,255,0,.72));
+}

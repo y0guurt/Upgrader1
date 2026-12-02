@@ -1,4 +1,4 @@
-const categories = {"gpu": ["Видеокарты", "GPU"], "cpu": ["Процессоры", "CPU"], "case": ["Корпусы", "CASE"], "ram": ["Оперативная память", "RAM"], "mb": ["Материнские платы", "MB"], "psu": ["Блоки питания", "PSU"], "ssd": ["Накопители SSD", "SSD"], "air": ["Воздушное охлаждение", "AIR"], "aio": ["Водяное охлаждение", "AIO"], "hdd": ["Жёсткие диски", "HDD"]};
+const categories = {"gpu":["Видеокарты","GPU"],"cpu":["Процессоры","CPU"],"case":["Корпусы","CASE"],"ram":["Оперативная память","RAM"],"mb":["Материнские платы","MB"],"psu":["Блоки питания","PSU"],"ssd":["Накопители SSD","SSD"],"air":["Воздушное охлаждение","AIR"],"aio":["Водяное охлаждение","AIO"],"hdd":["Жёсткие диски","HDD"]};
 const products = [
   {
     "id": "gpu-01",
@@ -452,7 +452,7 @@ const products = [
     "category": "case",
     "name": "DeepCool CH360",
     "brand": "DeepCool",
-    "price": 6490,
+    "price": 4799,
     "specs": [
       "Micro-ATX",
       "Сетчатая панель",
@@ -479,7 +479,7 @@ const products = [
     "category": "case",
     "name": "DeepCool CH560",
     "brand": "DeepCool",
-    "price": 8990,
+    "price": 8499,
     "specs": [
       "ATX",
       "Сетчатая панель",
@@ -506,7 +506,7 @@ const products = [
     "category": "case",
     "name": "Montech AIR 903 MAX",
     "brand": "Montech",
-    "price": 7990,
+    "price": 9299,
     "specs": [
       "ATX",
       "4 вентилятора",
@@ -533,7 +533,7 @@ const products = [
     "category": "case",
     "name": "NZXT H5 Flow",
     "brand": "NZXT",
-    "price": 9990,
+    "price": 15399,
     "specs": [
       "ATX",
       "Mid Tower",
@@ -560,7 +560,7 @@ const products = [
     "category": "case",
     "name": "Lian Li LANCOOL 216",
     "brand": "Lian Li",
-    "price": 10990,
+    "price": 9799,
     "specs": [
       "ATX",
       "Mid Tower",
@@ -587,7 +587,7 @@ const products = [
     "category": "case",
     "name": "Corsair 4000D Airflow",
     "brand": "Corsair",
-    "price": 11990,
+    "price": 18499,
     "specs": [
       "ATX",
       "Mid Tower",
@@ -614,7 +614,7 @@ const products = [
     "category": "ram",
     "name": "Kingston FURY Beast 16 ГБ DDR4-3200",
     "brand": "Kingston",
-    "price": 3990,
+    "price": 20799,
     "specs": [
       "2 × 8 ГБ",
       "DDR4",
@@ -642,7 +642,7 @@ const products = [
     "category": "ram",
     "name": "Kingston FURY Beast 32 ГБ DDR4-3200",
     "brand": "Kingston",
-    "price": 6990,
+    "price": 36799,
     "specs": [
       "2 × 16 ГБ",
       "DDR4",
@@ -670,7 +670,7 @@ const products = [
     "category": "ram",
     "name": "ADATA XPG Lancer Blade 32 ГБ DDR5-6000",
     "brand": "ADATA",
-    "price": 9990,
+    "price": 63499,
     "specs": [
       "2 × 16 ГБ",
       "DDR5",
@@ -698,7 +698,7 @@ const products = [
     "category": "ram",
     "name": "G.Skill Flare X5 32 ГБ DDR5-6000",
     "brand": "G.Skill",
-    "price": 11990,
+    "price": 78999,
     "specs": [
       "2 × 16 ГБ",
       "DDR5",
@@ -726,7 +726,7 @@ const products = [
     "category": "ram",
     "name": "Corsair Vengeance 32 ГБ DDR5-6000",
     "brand": "Corsair",
-    "price": 12990,
+    "price": 54999,
     "specs": [
       "2 × 16 ГБ",
       "DDR5",
@@ -754,7 +754,7 @@ const products = [
     "category": "ram",
     "name": "Kingston FURY Beast 64 ГБ DDR5-6000",
     "brand": "Kingston",
-    "price": 22990,
+    "price": 139999,
     "specs": [
       "2 × 32 ГБ",
       "DDR5",
@@ -782,7 +782,7 @@ const products = [
     "category": "mb",
     "name": "MSI B550-A PRO",
     "brand": "MSI",
-    "price": 10990,
+    "price": 10999,
     "specs": [
       "AM4",
       "B550",
@@ -811,7 +811,7 @@ const products = [
     "category": "mb",
     "name": "GIGABYTE B550M AORUS ELITE",
     "brand": "GIGABYTE",
-    "price": 9990,
+    "price": 10499,
     "specs": [
       "AM4",
       "B550",
@@ -838,21 +838,21 @@ const products = [
   {
     "id": "mb-03",
     "category": "mb",
-    "name": "ASRock B650M Pro RS",
+    "name": "ASRock B650M Pro RS WiFi",
     "brand": "ASRock",
-    "price": 14990,
+    "price": 14499,
     "specs": [
       "AM5",
       "B650",
       "Micro-ATX"
     ],
     "image": "images/mb-03.webp",
-    "source": "https://www.dns-shop.ru/search/?q=ASRock%20B650M%20Pro%20RS",
+    "source": "https://www.dns-shop.ru/search/?q=ASRock%20B650M%20Pro%20RS%20WiFi",
     "available": true,
     "details": {
       "Общие сведения": {
         "Производитель": "ASRock",
-        "Модель": "ASRock B650M Pro RS"
+        "Модель": "ASRock B650M Pro RS WiFi"
       },
       "Платформа": {
         "Сокет": "AM5",
@@ -860,7 +860,7 @@ const products = [
         "Форм-фактор": "Micro-ATX",
         "Тип памяти": "DDR5",
         "Слотов памяти": "4",
-        "Wi-Fi": "Нет"
+        "Wi-Fi": "Да"
       }
     }
   },
@@ -869,7 +869,7 @@ const products = [
     "category": "mb",
     "name": "MSI MAG B650 TOMAHAWK WIFI",
     "brand": "MSI",
-    "price": 22990,
+    "price": 21199,
     "specs": [
       "AM5",
       "B650",
@@ -896,26 +896,26 @@ const products = [
   {
     "id": "mb-05",
     "category": "mb",
-    "name": "ASUS TUF GAMING B650-PLUS WIFI",
+    "name": "ASUS TUF GAMING B650M-PLUS WIFI",
     "brand": "ASUS",
-    "price": 23990,
+    "price": 19999,
     "specs": [
       "AM5",
       "B650",
-      "ATX"
+      "Micro-ATX"
     ],
     "image": "images/mb-05.webp",
-    "source": "https://www.dns-shop.ru/search/?q=ASUS%20TUF%20GAMING%20B650-PLUS%20WIFI",
+    "source": "https://www.dns-shop.ru/search/?q=ASUS%20TUF%20GAMING%20B650M-PLUS%20WIFI",
     "available": true,
     "details": {
       "Общие сведения": {
         "Производитель": "ASUS",
-        "Модель": "ASUS TUF GAMING B650-PLUS WIFI"
+        "Модель": "ASUS TUF GAMING B650M-PLUS WIFI"
       },
       "Платформа": {
         "Сокет": "AM5",
         "Чипсет": "B650",
-        "Форм-фактор": "ATX",
+        "Форм-фактор": "Micro-ATX",
         "Тип памяти": "DDR5",
         "Слотов памяти": "4",
         "Wi-Fi": "Да"
@@ -925,25 +925,25 @@ const products = [
   {
     "id": "mb-06",
     "category": "mb",
-    "name": "GIGABYTE X870 AORUS ELITE WIFI7",
+    "name": "GIGABYTE X870E AORUS ELITE WIFI7",
     "brand": "GIGABYTE",
-    "price": 32990,
+    "price": 29599,
     "specs": [
       "AM5",
-      "X870",
+      "X870E",
       "ATX"
     ],
     "image": "images/mb-06.webp",
-    "source": "https://www.dns-shop.ru/search/?q=GIGABYTE%20X870%20AORUS%20ELITE%20WIFI7",
+    "source": "https://www.dns-shop.ru/search/?q=GIGABYTE%20X870E%20AORUS%20ELITE%20WIFI7",
     "available": true,
     "details": {
       "Общие сведения": {
         "Производитель": "GIGABYTE",
-        "Модель": "GIGABYTE X870 AORUS ELITE WIFI7"
+        "Модель": "GIGABYTE X870E AORUS ELITE WIFI7"
       },
       "Платформа": {
         "Сокет": "AM5",
-        "Чипсет": "X870",
+        "Чипсет": "X870E",
         "Форм-фактор": "ATX",
         "Тип памяти": "DDR5",
         "Слотов памяти": "4",
@@ -956,7 +956,7 @@ const products = [
     "category": "psu",
     "name": "DeepCool PK650D",
     "brand": "DeepCool",
-    "price": 4990,
+    "price": 4599,
     "specs": [
       "650 Вт",
       "80 PLUS Bronze",
@@ -983,7 +983,7 @@ const products = [
     "category": "psu",
     "name": "MSI MAG A650BN",
     "brand": "MSI",
-    "price": 5490,
+    "price": 4999,
     "specs": [
       "650 Вт",
       "80 PLUS Bronze",
@@ -1010,7 +1010,7 @@ const products = [
     "category": "psu",
     "name": "DeepCool PQ750M",
     "brand": "DeepCool",
-    "price": 8990,
+    "price": 4699,
     "specs": [
       "750 Вт",
       "80 PLUS Gold",
@@ -1037,7 +1037,7 @@ const products = [
     "category": "psu",
     "name": "Corsair RM850e",
     "brand": "Corsair",
-    "price": 12990,
+    "price": 18499,
     "specs": [
       "850 Вт",
       "80 PLUS Gold",
@@ -1064,7 +1064,7 @@ const products = [
     "category": "psu",
     "name": "be quiet! Pure Power 12 M 850W",
     "brand": "be quiet!",
-    "price": 13990,
+    "price": 3199,
     "specs": [
       "850 Вт",
       "80 PLUS Gold",
@@ -1091,7 +1091,7 @@ const products = [
     "category": "psu",
     "name": "Seasonic FOCUS GX-1000",
     "brand": "Seasonic",
-    "price": 19990,
+    "price": 18899,
     "specs": [
       "1000 Вт",
       "80 PLUS Gold",
@@ -1116,58 +1116,68 @@ const products = [
   {
     "id": "ssd-01",
     "category": "ssd",
-    "name": "Kingston NV2 500 ГБ",
+    "name": "Kingston NV3 1 ТБ",
     "brand": "Kingston",
-    "price": 3490,
+    "price": 14999,
     "specs": [
-      "500 ГБ",
-      "M.2 2280",
-      "PCIe 4.0"
+      "1 ТБ",
+      "6000 МБ/с чтение",
+      "4000 МБ/с запись"
     ],
     "image": "images/ssd-01.webp",
-    "source": "https://www.dns-shop.ru/search/?q=Kingston%20NV2%20500%20%D0%93%D0%91",
+    "source": "https://www.dns-shop.ru/search/?q=Kingston%20NV3%201%20%D0%A2%D0%91",
     "available": true,
     "details": {
       "Общие сведения": {
         "Производитель": "Kingston",
-        "Модель": "Kingston NV2 500 ГБ"
+        "Модель": "Kingston NV3 1 ТБ"
       },
       "Накопитель": {
-        "Объём": "500 ГБ",
+        "Объём": "1 ТБ",
         "Форм-фактор": "M.2 2280",
         "Интерфейс": "PCIe 4.0",
         "Протокол": "NVMe"
+      },
+      "Скорость": {
+        "Скорость чтения": "6000 МБ/с",
+        "Скорость записи": "4000 МБ/с"
+      },
+      "Ресурс": {
+        "Ресурс записи (TBW)": "320 ТБ"
       }
     }
   },
   {
     "id": "ssd-02",
     "category": "ssd",
-    "name": "Kingston KC3000 512 ГБ",
-    "brand": "Kingston",
-    "price": 4990,
+    "name": "Samsung 980 1 ТБ",
+    "brand": "Samsung",
+    "price": 25499,
     "specs": [
-      "512 ГБ",
-      "7000 МБ/с чтение",
-      "3900 МБ/с запись"
+      "1 ТБ",
+      "3500 МБ/с чтение",
+      "3000 МБ/с запись"
     ],
     "image": "images/ssd-02.webp",
-    "source": "https://www.dns-shop.ru/search/?q=Kingston%20KC3000%20512%20%D0%93%D0%91",
+    "source": "https://www.dns-shop.ru/search/?q=Samsung%20980%201%20%D0%A2%D0%91",
     "available": true,
     "details": {
       "Общие сведения": {
-        "Производитель": "Kingston",
-        "Модель": "Kingston KC3000 512 ГБ"
+        "Производитель": "Samsung",
+        "Модель": "Samsung 980 1 ТБ"
       },
       "Накопитель": {
-        "Объём": "512 ГБ",
+        "Объём": "1 ТБ",
         "Форм-фактор": "M.2 2280",
-        "Интерфейс": "PCIe 4.0",
+        "Интерфейс": "PCIe 3.0",
         "Протокол": "NVMe"
       },
       "Скорость": {
-        "Скорость чтения": "7000 МБ/с чтение",
-        "Скорость записи": "3900 МБ/с запись"
+        "Скорость чтения": "3500 МБ/с",
+        "Скорость записи": "3000 МБ/с"
+      },
+      "Ресурс": {
+        "Ресурс записи (TBW)": "600 ТБ"
       }
     }
   },
@@ -1176,7 +1186,7 @@ const products = [
     "category": "ssd",
     "name": "Kingston KC3000 1 ТБ",
     "brand": "Kingston",
-    "price": 7990,
+    "price": 24199,
     "specs": [
       "1024 ГБ",
       "7000 МБ/с чтение",
@@ -1197,35 +1207,45 @@ const products = [
         "Протокол": "NVMe"
       },
       "Скорость": {
-        "Скорость чтения": "7000 МБ/с чтение",
-        "Скорость записи": "6000 МБ/с запись"
+        "Скорость чтения": "7000 МБ/с",
+        "Скорость записи": "6000 МБ/с"
+      },
+      "Ресурс": {
+        "Ресурс записи (TBW)": "800 ТБ"
       }
     }
   },
   {
     "id": "ssd-04",
     "category": "ssd",
-    "name": "Samsung 990 PRO 1 ТБ",
+    "name": "Samsung 990 PRO 2 ТБ",
     "brand": "Samsung",
-    "price": 11990,
+    "price": 39999,
     "specs": [
-      "1 ТБ",
-      "PCIe 4.0",
-      "M.2 2280"
+      "2 ТБ",
+      "7450 МБ/с чтение",
+      "6900 МБ/с запись"
     ],
     "image": "images/ssd-04.webp",
-    "source": "https://www.dns-shop.ru/search/?q=Samsung%20990%20PRO%201%20%D0%A2%D0%91",
+    "source": "https://www.dns-shop.ru/search/?q=Samsung%20990%20PRO%202%20%D0%A2%D0%91",
     "available": true,
     "details": {
       "Общие сведения": {
         "Производитель": "Samsung",
-        "Модель": "Samsung 990 PRO 1 ТБ"
+        "Модель": "Samsung 990 PRO 2 ТБ"
       },
       "Накопитель": {
-        "Объём": "1 ТБ",
+        "Объём": "2 ТБ",
         "Форм-фактор": "M.2 2280",
         "Интерфейс": "PCIe 4.0",
         "Протокол": "NVMe"
+      },
+      "Скорость": {
+        "Скорость чтения": "7450 МБ/с",
+        "Скорость записи": "6900 МБ/с"
+      },
+      "Ресурс": {
+        "Ресурс записи (TBW)": "1200 ТБ"
       }
     }
   },
@@ -1234,11 +1254,11 @@ const products = [
     "category": "ssd",
     "name": "WD Black SN850X 2 ТБ",
     "brand": "WD",
-    "price": 16990,
+    "price": 45299,
     "specs": [
       "2 ТБ",
-      "PCIe 4.0",
-      "M.2 2280"
+      "7300 МБ/с чтение",
+      "6600 МБ/с запись"
     ],
     "image": "images/ssd-05.webp",
     "source": "https://www.dns-shop.ru/search/?q=WD%20Black%20SN850X%202%20%D0%A2%D0%91",
@@ -1252,34 +1272,50 @@ const products = [
         "Объём": "2 ТБ",
         "Форм-фактор": "M.2 2280",
         "Интерфейс": "PCIe 4.0",
-        "Протокол": "NVMe"
+        "Протокол": "NVMe",
+        "Радиатор": "Есть"
+      },
+      "Скорость": {
+        "Скорость чтения": "7300 МБ/с",
+        "Скорость записи": "6600 МБ/с"
+      },
+      "Ресурс": {
+        "Ресурс записи (TBW)": "1200 ТБ"
       }
     }
   },
   {
     "id": "ssd-06",
     "category": "ssd",
-    "name": "Samsung 870 EVO 2 ТБ",
-    "brand": "Samsung",
-    "price": 15990,
+    "name": "Crucial T700 2 ТБ",
+    "brand": "Crucial",
+    "price": 41299,
     "specs": [
       "2 ТБ",
-      "SATA III",
-      "2.5 дюйма"
+      "12400 МБ/с чтение",
+      "11800 МБ/с запись"
     ],
     "image": "images/ssd-06.webp",
-    "source": "https://www.dns-shop.ru/search/?q=Samsung%20870%20EVO%202%20%D0%A2%D0%91",
+    "source": "https://www.dns-shop.ru/search/?q=Crucial%20T700%202%20%D0%A2%D0%91",
     "available": true,
     "details": {
       "Общие сведения": {
-        "Производитель": "Samsung",
-        "Модель": "Samsung 870 EVO 2 ТБ"
+        "Производитель": "Crucial",
+        "Модель": "Crucial T700 2 ТБ"
       },
       "Накопитель": {
         "Объём": "2 ТБ",
-        "Форм-фактор": "2.5 дюйма",
-        "Интерфейс": "SATA III",
-        "Протокол": "AHCI"
+        "Форм-фактор": "M.2 2280",
+        "Интерфейс": "PCIe 5.0",
+        "Протокол": "NVMe",
+        "Радиатор": "Есть"
+      },
+      "Скорость": {
+        "Скорость чтения": "12400 МБ/с",
+        "Скорость записи": "11800 МБ/с"
+      },
+      "Ресурс": {
+        "Ресурс записи (TBW)": "1200 ТБ"
       }
     }
   },
@@ -1288,7 +1324,7 @@ const products = [
     "category": "air",
     "name": "DeepCool AG400",
     "brand": "DeepCool",
-    "price": 2190,
+    "price": 1699,
     "specs": [
       "120 мм",
       "4 тепловые трубки",
@@ -1315,7 +1351,7 @@ const products = [
     "category": "air",
     "name": "DeepCool AK400",
     "brand": "DeepCool",
-    "price": 2990,
+    "price": 2050,
     "specs": [
       "120 мм",
       "4 тепловые трубки",
@@ -1342,7 +1378,7 @@ const products = [
     "category": "air",
     "name": "DeepCool AK620",
     "brand": "DeepCool",
-    "price": 5990,
+    "price": 4899,
     "specs": [
       "2 × 120 мм",
       "6 тепловых трубок",
@@ -1369,7 +1405,7 @@ const products = [
     "category": "air",
     "name": "Thermalright Peerless Assassin 120 SE",
     "brand": "Thermalright",
-    "price": 4490,
+    "price": 3099,
     "specs": [
       "2 × 120 мм",
       "6 тепловых трубок",
@@ -1394,27 +1430,30 @@ const products = [
   {
     "id": "air-05",
     "category": "air",
-    "name": "be quiet! Dark Rock Pro 5",
+    "name": "be quiet! Dark Rock Elite",
     "brand": "be quiet!",
-    "price": 9990,
+    "price": 6499,
     "specs": [
-      "Две башни",
+      "2 × 135 мм",
       "7 тепловых трубок",
-      "PWM"
+      "Две башни"
     ],
     "image": "images/air-05.webp",
-    "source": "https://www.dns-shop.ru/search/?q=be%20quiet%21%20Dark%20Rock%20Pro%205",
+    "source": "https://www.bequiet.com/en/cpucooler/4468",
     "available": true,
     "details": {
       "Общие сведения": {
         "Производитель": "be quiet!",
-        "Модель": "be quiet! Dark Rock Pro 5"
+        "Модель": "be quiet! Dark Rock Elite"
       },
       "Охлаждение": {
         "Тип": "Воздушное",
         "Тепловые трубки": "7 тепловых трубок",
         "Конструкция": "Две башни",
-        "Вентиляторы": "120 + 135 мм"
+        "Вентиляторы": "2 × 135 мм",
+        "Максимальная рассеиваемая мощность": "280 Вт",
+        "Подсветка": "ARGB",
+        "Управление": "PWM"
       }
     }
   },
@@ -1423,7 +1462,7 @@ const products = [
     "category": "air",
     "name": "Noctua NH-D15",
     "brand": "Noctua",
-    "price": 12990,
+    "price": 3280,
     "specs": [
       "2 × 140 мм",
       "6 тепловых трубок",
@@ -1450,7 +1489,7 @@ const products = [
     "category": "aio",
     "name": "DeepCool LE520",
     "brand": "DeepCool",
-    "price": 6490,
+    "price": 3299,
     "specs": [
       "240 мм",
       "2 × 120 мм",
@@ -1477,7 +1516,7 @@ const products = [
     "category": "aio",
     "name": "DeepCool LE720",
     "brand": "DeepCool",
-    "price": 8990,
+    "price": 13195,
     "specs": [
       "360 мм",
       "3 × 120 мм",
@@ -1504,7 +1543,7 @@ const products = [
     "category": "aio",
     "name": "Arctic Liquid Freezer III 240",
     "brand": "Arctic",
-    "price": 9990,
+    "price": 8199,
     "specs": [
       "240 мм",
       "2 × 120 мм",
@@ -1531,7 +1570,7 @@ const products = [
     "category": "aio",
     "name": "Arctic Liquid Freezer III 360",
     "brand": "Arctic",
-    "price": 12990,
+    "price": 8699,
     "specs": [
       "360 мм",
       "3 × 120 мм",
@@ -1558,7 +1597,7 @@ const products = [
     "category": "aio",
     "name": "NZXT Kraken 240",
     "brand": "NZXT",
-    "price": 15990,
+    "price": 18499,
     "specs": [
       "240 мм",
       "2 × 120 мм",
@@ -1585,7 +1624,7 @@ const products = [
     "category": "aio",
     "name": "Corsair iCUE H150i Elite CAPELLIX XT",
     "brand": "Corsair",
-    "price": 22990,
+    "price": 20999,
     "specs": [
       "360 мм",
       "3 × 120 мм",
@@ -1612,7 +1651,7 @@ const products = [
     "category": "hdd",
     "name": "WD Blue 1 ТБ WD10EZEX",
     "brand": "WD",
-    "price": 4990,
+    "price": 14499,
     "specs": [
       "1 ТБ",
       "7200 об/мин",
@@ -1639,7 +1678,7 @@ const products = [
     "category": "hdd",
     "name": "Seagate BarraCuda 2 ТБ ST2000DM008",
     "brand": "Seagate",
-    "price": 6490,
+    "price": 11605,
     "specs": [
       "2 ТБ",
       "7200 об/мин",
@@ -1664,26 +1703,28 @@ const products = [
   {
     "id": "hdd-03",
     "category": "hdd",
-    "name": "Toshiba P300 3 ТБ",
+    "name": "Toshiba P300 1 ТБ HDWD110",
     "brand": "Toshiba",
-    "price": 7990,
+    "price": 20199,
     "specs": [
-      "3 ТБ",
-      "3.5 дюйма",
+      "1 ТБ",
+      "7200 об/мин",
       "SATA III"
     ],
     "image": "images/hdd-03.webp",
-    "source": "https://www.dns-shop.ru/search/?q=Toshiba%20P300%203%20%D0%A2%D0%91",
+    "source": "https://www.dns-shop.ru/search/?q=Toshiba%20P300%201%20%D0%A2%D0%91%20HDWD110",
     "available": true,
     "details": {
       "Общие сведения": {
         "Производитель": "Toshiba",
-        "Модель": "Toshiba P300 3 ТБ"
+        "Модель": "Toshiba P300 1 ТБ HDWD110"
       },
       "Накопитель": {
-        "Объём": "3 ТБ",
+        "Объём": "1 ТБ",
         "Форм-фактор": "3.5 дюйма",
-        "Интерфейс": "SATA III"
+        "Интерфейс": "SATA III",
+        "Скорость вращения": "7200 об/мин",
+        "Буфер": "64 МБ"
       }
     }
   },
@@ -1692,7 +1733,7 @@ const products = [
     "category": "hdd",
     "name": "WD Red Plus 4 ТБ WD40EFPX",
     "brand": "WD",
-    "price": 11990,
+    "price": 23999,
     "specs": [
       "4 ТБ",
       "CMR",
@@ -1719,7 +1760,7 @@ const products = [
     "category": "hdd",
     "name": "Seagate IronWolf 6 ТБ ST6000VN001",
     "brand": "Seagate",
-    "price": 16990,
+    "price": 33799,
     "specs": [
       "6 ТБ",
       "CMR",
@@ -1746,7 +1787,7 @@ const products = [
     "category": "hdd",
     "name": "WD Black 8 ТБ WD8002FZWX",
     "brand": "WD",
-    "price": 24990,
+    "price": 64999,
     "specs": [
       "8 ТБ",
       "7200 об/мин",
