@@ -1,0 +1,903 @@
+const categories = {"gpu": ["Видеокарты", "GPU"], "cpu": ["Процессоры", "CPU"], "case": ["Корпусы", "CASE"], "ram": ["Оперативная память", "RAM"], "mb": ["Материнские платы", "MB"], "psu": ["Блоки питания", "PSU"], "ssd": ["Накопители SSD", "SSD"], "air": ["Воздушное охлаждение", "AIR"], "aio": ["Водяное охлаждение", "AIO"], "hdd": ["Жёсткие диски", "HDD"]};
+const products = [
+  {
+    "id": "gpu-01",
+    "category": "gpu",
+    "name": "GeForce RTX 3060 GIGABYTE GAMING OC",
+    "brand": "GIGABYTE",
+    "price": 28990,
+    "specs": [
+      "12 ГБ GDDR6",
+      "192 бит",
+      "PCIe 4.0"
+    ],
+    "image": "images/gpu-01.webp",
+    "source": "https://www.dns-shop.ru/search/?q=GeForce%20RTX%203060%20GIGABYTE%20GAMING%20OC",
+    "available": true
+  },
+  {
+    "id": "gpu-02",
+    "category": "gpu",
+    "name": "MSI GeForce RTX 4060 VENTUS 2X",
+    "brand": "MSI",
+    "price": 32990,
+    "specs": [
+      "8 ГБ GDDR6",
+      "128 бит",
+      "PCIe 4.0"
+    ],
+    "image": "images/gpu-02.webp",
+    "source": "https://www.dns-shop.ru/search/?q=MSI%20GeForce%20RTX%204060%20VENTUS%202X",
+    "available": true
+  },
+  {
+    "id": "gpu-03",
+    "category": "gpu",
+    "name": "Palit GeForce RTX 4060 Ti Dual",
+    "brand": "Palit",
+    "price": 44990,
+    "specs": [
+      "8 ГБ GDDR6",
+      "128 бит",
+      "PCIe 4.0"
+    ],
+    "image": "images/gpu-03.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Palit%20GeForce%20RTX%204060%20Ti%20Dual",
+    "available": true
+  },
+  {
+    "id": "gpu-04",
+    "category": "gpu",
+    "name": "GIGABYTE GeForce RTX 4070 SUPER WINDFORCE OC",
+    "brand": "GIGABYTE",
+    "price": 69990,
+    "specs": [
+      "12 ГБ GDDR6X",
+      "192 бит",
+      "PCIe 4.0"
+    ],
+    "image": "images/gpu-04.webp",
+    "source": "https://www.dns-shop.ru/search/?q=GIGABYTE%20GeForce%20RTX%204070%20SUPER%20WINDFORCE%20OC",
+    "available": true
+  },
+  {
+    "id": "gpu-05",
+    "category": "gpu",
+    "name": "MSI GeForce RTX 5070 VENTUS 2X OC",
+    "brand": "MSI",
+    "price": 74990,
+    "specs": [
+      "12 ГБ GDDR7",
+      "192 бит",
+      "PCIe 5.0"
+    ],
+    "image": "images/gpu-05.webp",
+    "source": "https://www.dns-shop.ru/search/?q=MSI%20GeForce%20RTX%205070%20VENTUS%202X%20OC",
+    "available": true
+  },
+  {
+    "id": "gpu-06",
+    "category": "gpu",
+    "name": "Palit GeForce RTX 5080 GamingPro",
+    "brand": "Palit",
+    "price": 139990,
+    "specs": [
+      "16 ГБ GDDR7",
+      "256 бит",
+      "PCIe 5.0"
+    ],
+    "image": "images/gpu-06.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Palit%20GeForce%20RTX%205080%20GamingPro",
+    "available": true
+  },
+  {
+    "id": "cpu-01",
+    "category": "cpu",
+    "name": "AMD Ryzen 5 5600",
+    "brand": "AMD",
+    "price": 8990,
+    "specs": [
+      "AM4",
+      "6 ядер / 12 потоков",
+      "65 Вт"
+    ],
+    "image": "images/cpu-01.webp",
+    "source": "https://www.dns-shop.ru/search/?q=AMD%20Ryzen%205%205600",
+    "available": true
+  },
+  {
+    "id": "cpu-02",
+    "category": "cpu",
+    "name": "AMD Ryzen 7 5700X3D",
+    "brand": "AMD",
+    "price": 19990,
+    "specs": [
+      "AM4",
+      "8 ядер / 16 потоков",
+      "96 МБ L3"
+    ],
+    "image": "images/cpu-02.webp",
+    "source": "https://www.dns-shop.ru/search/?q=AMD%20Ryzen%207%205700X3D",
+    "available": true
+  },
+  {
+    "id": "cpu-03",
+    "category": "cpu",
+    "name": "AMD Ryzen 5 7600",
+    "brand": "AMD",
+    "price": 16990,
+    "specs": [
+      "AM5",
+      "6 ядер / 12 потоков",
+      "65 Вт"
+    ],
+    "image": "images/cpu-03.webp",
+    "source": "https://www.dns-shop.ru/search/?q=AMD%20Ryzen%205%207600",
+    "available": true
+  },
+  {
+    "id": "cpu-04",
+    "category": "cpu",
+    "name": "AMD Ryzen 7 7800X3D",
+    "brand": "AMD",
+    "price": 38990,
+    "specs": [
+      "AM5",
+      "8 ядер / 16 потоков",
+      "96 МБ L3"
+    ],
+    "image": "images/cpu-04.webp",
+    "source": "https://www.dns-shop.ru/search/?q=AMD%20Ryzen%207%207800X3D",
+    "available": true
+  },
+  {
+    "id": "cpu-05",
+    "category": "cpu",
+    "name": "AMD Ryzen 7 9800X3D",
+    "brand": "AMD",
+    "price": 49990,
+    "specs": [
+      "AM5",
+      "8 ядер / 16 потоков",
+      "120 Вт"
+    ],
+    "image": "images/cpu-05.webp",
+    "source": "https://www.dns-shop.ru/search/?q=AMD%20Ryzen%207%209800X3D",
+    "available": true
+  },
+  {
+    "id": "cpu-06",
+    "category": "cpu",
+    "name": "AMD Ryzen 9 9950X3D",
+    "brand": "AMD",
+    "price": 74990,
+    "specs": [
+      "AM5",
+      "16 ядер / 32 потока",
+      "170 Вт"
+    ],
+    "image": "images/cpu-06.webp",
+    "source": "https://www.dns-shop.ru/search/?q=AMD%20Ryzen%209%209950X3D",
+    "available": true
+  },
+  {
+    "id": "case-01",
+    "category": "case",
+    "name": "DeepCool CH360",
+    "brand": "DeepCool",
+    "price": 6490,
+    "specs": [
+      "Micro-ATX",
+      "Сетчатая панель",
+      "Закалённое стекло"
+    ],
+    "image": "images/case-01.webp",
+    "source": "https://www.dns-shop.ru/search/?q=DeepCool%20CH360",
+    "available": true
+  },
+  {
+    "id": "case-02",
+    "category": "case",
+    "name": "DeepCool CH560",
+    "brand": "DeepCool",
+    "price": 8990,
+    "specs": [
+      "ATX",
+      "Сетчатая панель",
+      "Закалённое стекло"
+    ],
+    "image": "images/case-02.webp",
+    "source": "https://www.dns-shop.ru/search/?q=DeepCool%20CH560",
+    "available": true
+  },
+  {
+    "id": "case-03",
+    "category": "case",
+    "name": "Montech AIR 903 MAX",
+    "brand": "Montech",
+    "price": 7990,
+    "specs": [
+      "ATX",
+      "4 вентилятора",
+      "Сетчатая панель"
+    ],
+    "image": "images/case-03.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Montech%20AIR%20903%20MAX",
+    "available": true
+  },
+  {
+    "id": "case-04",
+    "category": "case",
+    "name": "NZXT H5 Flow",
+    "brand": "NZXT",
+    "price": 9990,
+    "specs": [
+      "ATX",
+      "Mid Tower",
+      "Сетчатая панель"
+    ],
+    "image": "images/case-04.webp",
+    "source": "https://www.dns-shop.ru/search/?q=NZXT%20H5%20Flow",
+    "available": true
+  },
+  {
+    "id": "case-05",
+    "category": "case",
+    "name": "Lian Li LANCOOL 216",
+    "brand": "Lian Li",
+    "price": 10990,
+    "specs": [
+      "ATX",
+      "Mid Tower",
+      "Сетчатая панель"
+    ],
+    "image": "images/case-05.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Lian%20Li%20LANCOOL%20216",
+    "available": true
+  },
+  {
+    "id": "case-06",
+    "category": "case",
+    "name": "Corsair 4000D Airflow",
+    "brand": "Corsair",
+    "price": 11990,
+    "specs": [
+      "ATX",
+      "Mid Tower",
+      "Закалённое стекло"
+    ],
+    "image": "images/case-06.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Corsair%204000D%20Airflow",
+    "available": true
+  },
+  {
+    "id": "ram-01",
+    "category": "ram",
+    "name": "Kingston FURY Beast 16 ГБ DDR4-3200",
+    "brand": "Kingston",
+    "price": 3990,
+    "specs": [
+      "2 × 8 ГБ",
+      "DDR4",
+      "3200 МТ/с"
+    ],
+    "image": "images/ram-01.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Kingston%20FURY%20Beast%2016%20%D0%93%D0%91%20DDR4-3200",
+    "available": true
+  },
+  {
+    "id": "ram-02",
+    "category": "ram",
+    "name": "Kingston FURY Beast 32 ГБ DDR4-3200",
+    "brand": "Kingston",
+    "price": 6990,
+    "specs": [
+      "2 × 16 ГБ",
+      "DDR4",
+      "3200 МТ/с"
+    ],
+    "image": "images/ram-02.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Kingston%20FURY%20Beast%2032%20%D0%93%D0%91%20DDR4-3200",
+    "available": true
+  },
+  {
+    "id": "ram-03",
+    "category": "ram",
+    "name": "ADATA XPG Lancer Blade 32 ГБ DDR5-6000",
+    "brand": "ADATA",
+    "price": 9990,
+    "specs": [
+      "2 × 16 ГБ",
+      "DDR5",
+      "6000 МТ/с"
+    ],
+    "image": "images/ram-03.webp",
+    "source": "https://www.dns-shop.ru/search/?q=ADATA%20XPG%20Lancer%20Blade%2032%20%D0%93%D0%91%20DDR5-6000",
+    "available": true
+  },
+  {
+    "id": "ram-04",
+    "category": "ram",
+    "name": "G.Skill Flare X5 32 ГБ DDR5-6000",
+    "brand": "G.Skill",
+    "price": 11990,
+    "specs": [
+      "2 × 16 ГБ",
+      "DDR5",
+      "AMD EXPO"
+    ],
+    "image": "images/ram-04.webp",
+    "source": "https://www.dns-shop.ru/search/?q=G.Skill%20Flare%20X5%2032%20%D0%93%D0%91%20DDR5-6000",
+    "available": true
+  },
+  {
+    "id": "ram-05",
+    "category": "ram",
+    "name": "Corsair Vengeance 32 ГБ DDR5-6000",
+    "brand": "Corsair",
+    "price": 12990,
+    "specs": [
+      "2 × 16 ГБ",
+      "DDR5",
+      "6000 МТ/с"
+    ],
+    "image": "images/ram-05.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Corsair%20Vengeance%2032%20%D0%93%D0%91%20DDR5-6000",
+    "available": true
+  },
+  {
+    "id": "ram-06",
+    "category": "ram",
+    "name": "Kingston FURY Beast 64 ГБ DDR5-6000",
+    "brand": "Kingston",
+    "price": 22990,
+    "specs": [
+      "2 × 32 ГБ",
+      "DDR5",
+      "6000 МТ/с"
+    ],
+    "image": "images/ram-06.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Kingston%20FURY%20Beast%2064%20%D0%93%D0%91%20DDR5-6000",
+    "available": true
+  },
+  {
+    "id": "mb-01",
+    "category": "mb",
+    "name": "MSI B550-A PRO",
+    "brand": "MSI",
+    "price": 10990,
+    "specs": [
+      "AM4",
+      "B550",
+      "ATX"
+    ],
+    "image": "images/mb-01.webp",
+    "source": "https://www.dns-shop.ru/search/?q=MSI%20B550-A%20PRO",
+    "available": true
+  },
+  {
+    "id": "mb-02",
+    "category": "mb",
+    "name": "GIGABYTE B550M AORUS ELITE",
+    "brand": "GIGABYTE",
+    "price": 9990,
+    "specs": [
+      "AM4",
+      "B550",
+      "Micro-ATX"
+    ],
+    "image": "images/mb-02.webp",
+    "source": "https://www.dns-shop.ru/search/?q=GIGABYTE%20B550M%20AORUS%20ELITE",
+    "available": true
+  },
+  {
+    "id": "mb-03",
+    "category": "mb",
+    "name": "ASRock B650M Pro RS",
+    "brand": "ASRock",
+    "price": 14990,
+    "specs": [
+      "AM5",
+      "B650",
+      "Micro-ATX"
+    ],
+    "image": "images/mb-03.webp",
+    "source": "https://www.dns-shop.ru/search/?q=ASRock%20B650M%20Pro%20RS",
+    "available": true
+  },
+  {
+    "id": "mb-04",
+    "category": "mb",
+    "name": "MSI MAG B650 TOMAHAWK WIFI",
+    "brand": "MSI",
+    "price": 22990,
+    "specs": [
+      "AM5",
+      "B650",
+      "ATX"
+    ],
+    "image": "images/mb-04.webp",
+    "source": "https://www.dns-shop.ru/search/?q=MSI%20MAG%20B650%20TOMAHAWK%20WIFI",
+    "available": true
+  },
+  {
+    "id": "mb-05",
+    "category": "mb",
+    "name": "ASUS TUF GAMING B650-PLUS WIFI",
+    "brand": "ASUS",
+    "price": 23990,
+    "specs": [
+      "AM5",
+      "B650",
+      "ATX"
+    ],
+    "image": "images/mb-05.webp",
+    "source": "https://www.dns-shop.ru/search/?q=ASUS%20TUF%20GAMING%20B650-PLUS%20WIFI",
+    "available": true
+  },
+  {
+    "id": "mb-06",
+    "category": "mb",
+    "name": "GIGABYTE X870 AORUS ELITE WIFI7",
+    "brand": "GIGABYTE",
+    "price": 32990,
+    "specs": [
+      "AM5",
+      "X870",
+      "ATX"
+    ],
+    "image": "images/mb-06.webp",
+    "source": "https://www.dns-shop.ru/search/?q=GIGABYTE%20X870%20AORUS%20ELITE%20WIFI7",
+    "available": true
+  },
+  {
+    "id": "psu-01",
+    "category": "psu",
+    "name": "DeepCool PK650D",
+    "brand": "DeepCool",
+    "price": 4990,
+    "specs": [
+      "650 Вт",
+      "80 PLUS Bronze",
+      "ATX"
+    ],
+    "image": "images/psu-01.webp",
+    "source": "https://www.dns-shop.ru/search/?q=DeepCool%20PK650D",
+    "available": true
+  },
+  {
+    "id": "psu-02",
+    "category": "psu",
+    "name": "MSI MAG A650BN",
+    "brand": "MSI",
+    "price": 5490,
+    "specs": [
+      "650 Вт",
+      "80 PLUS Bronze",
+      "ATX"
+    ],
+    "image": "images/psu-02.webp",
+    "source": "https://www.dns-shop.ru/search/?q=MSI%20MAG%20A650BN",
+    "available": true
+  },
+  {
+    "id": "psu-03",
+    "category": "psu",
+    "name": "DeepCool PQ750M",
+    "brand": "DeepCool",
+    "price": 8990,
+    "specs": [
+      "750 Вт",
+      "80 PLUS Gold",
+      "Модульный"
+    ],
+    "image": "images/psu-03.webp",
+    "source": "https://www.dns-shop.ru/search/?q=DeepCool%20PQ750M",
+    "available": true
+  },
+  {
+    "id": "psu-04",
+    "category": "psu",
+    "name": "Corsair RM850e",
+    "brand": "Corsair",
+    "price": 12990,
+    "specs": [
+      "850 Вт",
+      "80 PLUS Gold",
+      "Модульный"
+    ],
+    "image": "images/psu-04.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Corsair%20RM850e",
+    "available": true
+  },
+  {
+    "id": "psu-05",
+    "category": "psu",
+    "name": "be quiet! Pure Power 12 M 850W",
+    "brand": "be quiet!",
+    "price": 13990,
+    "specs": [
+      "850 Вт",
+      "80 PLUS Gold",
+      "Модульный"
+    ],
+    "image": "images/psu-05.webp",
+    "source": "https://www.dns-shop.ru/search/?q=be%20quiet%21%20Pure%20Power%2012%20M%20850W",
+    "available": true
+  },
+  {
+    "id": "psu-06",
+    "category": "psu",
+    "name": "Seasonic FOCUS GX-1000",
+    "brand": "Seasonic",
+    "price": 19990,
+    "specs": [
+      "1000 Вт",
+      "80 PLUS Gold",
+      "Модульный"
+    ],
+    "image": "images/psu-06.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Seasonic%20FOCUS%20GX-1000",
+    "available": true
+  },
+  {
+    "id": "ssd-01",
+    "category": "ssd",
+    "name": "Kingston NV2 500 ГБ",
+    "brand": "Kingston",
+    "price": 3490,
+    "specs": [
+      "500 ГБ",
+      "M.2 2280",
+      "PCIe 4.0"
+    ],
+    "image": "images/ssd-01.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Kingston%20NV2%20500%20%D0%93%D0%91",
+    "available": true
+  },
+  {
+    "id": "ssd-02",
+    "category": "ssd",
+    "name": "Kingston KC3000 512 ГБ",
+    "brand": "Kingston",
+    "price": 4990,
+    "specs": [
+      "512 ГБ",
+      "7000 МБ/с чтение",
+      "3900 МБ/с запись"
+    ],
+    "image": "images/ssd-02.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Kingston%20KC3000%20512%20%D0%93%D0%91",
+    "available": true
+  },
+  {
+    "id": "ssd-03",
+    "category": "ssd",
+    "name": "Kingston KC3000 1 ТБ",
+    "brand": "Kingston",
+    "price": 7990,
+    "specs": [
+      "1024 ГБ",
+      "7000 МБ/с чтение",
+      "6000 МБ/с запись"
+    ],
+    "image": "images/ssd-03.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Kingston%20KC3000%201%20%D0%A2%D0%91",
+    "available": true
+  },
+  {
+    "id": "ssd-04",
+    "category": "ssd",
+    "name": "Samsung 990 PRO 1 ТБ",
+    "brand": "Samsung",
+    "price": 11990,
+    "specs": [
+      "1 ТБ",
+      "PCIe 4.0",
+      "M.2 2280"
+    ],
+    "image": "images/ssd-04.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Samsung%20990%20PRO%201%20%D0%A2%D0%91",
+    "available": true
+  },
+  {
+    "id": "ssd-05",
+    "category": "ssd",
+    "name": "WD Black SN850X 2 ТБ",
+    "brand": "WD",
+    "price": 16990,
+    "specs": [
+      "2 ТБ",
+      "PCIe 4.0",
+      "M.2 2280"
+    ],
+    "image": "images/ssd-05.webp",
+    "source": "https://www.dns-shop.ru/search/?q=WD%20Black%20SN850X%202%20%D0%A2%D0%91",
+    "available": true
+  },
+  {
+    "id": "ssd-06",
+    "category": "ssd",
+    "name": "Samsung 870 EVO 2 ТБ",
+    "brand": "Samsung",
+    "price": 15990,
+    "specs": [
+      "2 ТБ",
+      "SATA III",
+      "2.5 дюйма"
+    ],
+    "image": "images/ssd-06.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Samsung%20870%20EVO%202%20%D0%A2%D0%91",
+    "available": true
+  },
+  {
+    "id": "air-01",
+    "category": "air",
+    "name": "DeepCool AG400",
+    "brand": "DeepCool",
+    "price": 2190,
+    "specs": [
+      "120 мм",
+      "4 тепловые трубки",
+      "Башенный"
+    ],
+    "image": "images/air-01.webp",
+    "source": "https://www.dns-shop.ru/search/?q=DeepCool%20AG400",
+    "available": true
+  },
+  {
+    "id": "air-02",
+    "category": "air",
+    "name": "DeepCool AK400",
+    "brand": "DeepCool",
+    "price": 2990,
+    "specs": [
+      "120 мм",
+      "4 тепловые трубки",
+      "Башенный"
+    ],
+    "image": "images/air-02.webp",
+    "source": "https://www.dns-shop.ru/search/?q=DeepCool%20AK400",
+    "available": true
+  },
+  {
+    "id": "air-03",
+    "category": "air",
+    "name": "DeepCool AK620",
+    "brand": "DeepCool",
+    "price": 5990,
+    "specs": [
+      "2 × 120 мм",
+      "6 тепловых трубок",
+      "Две башни"
+    ],
+    "image": "images/air-03.webp",
+    "source": "https://www.dns-shop.ru/search/?q=DeepCool%20AK620",
+    "available": true
+  },
+  {
+    "id": "air-04",
+    "category": "air",
+    "name": "Thermalright Peerless Assassin 120 SE",
+    "brand": "Thermalright",
+    "price": 4490,
+    "specs": [
+      "2 × 120 мм",
+      "6 тепловых трубок",
+      "Две башни"
+    ],
+    "image": "images/air-04.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Thermalright%20Peerless%20Assassin%20120%20SE",
+    "available": true
+  },
+  {
+    "id": "air-05",
+    "category": "air",
+    "name": "be quiet! Dark Rock Pro 5",
+    "brand": "be quiet!",
+    "price": 9990,
+    "specs": [
+      "Две башни",
+      "7 тепловых трубок",
+      "PWM"
+    ],
+    "image": "images/air-05.webp",
+    "source": "https://www.dns-shop.ru/search/?q=be%20quiet%21%20Dark%20Rock%20Pro%205",
+    "available": true
+  },
+  {
+    "id": "air-06",
+    "category": "air",
+    "name": "Noctua NH-D15",
+    "brand": "Noctua",
+    "price": 12990,
+    "specs": [
+      "2 × 140 мм",
+      "6 тепловых трубок",
+      "Две башни"
+    ],
+    "image": "images/air-06.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Noctua%20NH-D15",
+    "available": true
+  },
+  {
+    "id": "aio-01",
+    "category": "aio",
+    "name": "DeepCool LE520",
+    "brand": "DeepCool",
+    "price": 6490,
+    "specs": [
+      "240 мм",
+      "2 × 120 мм",
+      "ARGB"
+    ],
+    "image": "images/aio-01.webp",
+    "source": "https://www.dns-shop.ru/search/?q=DeepCool%20LE520",
+    "available": true
+  },
+  {
+    "id": "aio-02",
+    "category": "aio",
+    "name": "DeepCool LE720",
+    "brand": "DeepCool",
+    "price": 8990,
+    "specs": [
+      "360 мм",
+      "3 × 120 мм",
+      "ARGB"
+    ],
+    "image": "images/aio-02.webp",
+    "source": "https://www.dns-shop.ru/search/?q=DeepCool%20LE720",
+    "available": true
+  },
+  {
+    "id": "aio-03",
+    "category": "aio",
+    "name": "Arctic Liquid Freezer III 240",
+    "brand": "Arctic",
+    "price": 9990,
+    "specs": [
+      "240 мм",
+      "2 × 120 мм",
+      "PWM"
+    ],
+    "image": "images/aio-03.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Arctic%20Liquid%20Freezer%20III%20240",
+    "available": true
+  },
+  {
+    "id": "aio-04",
+    "category": "aio",
+    "name": "Arctic Liquid Freezer III 360",
+    "brand": "Arctic",
+    "price": 12990,
+    "specs": [
+      "360 мм",
+      "3 × 120 мм",
+      "PWM"
+    ],
+    "image": "images/aio-04.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Arctic%20Liquid%20Freezer%20III%20360",
+    "available": true
+  },
+  {
+    "id": "aio-05",
+    "category": "aio",
+    "name": "NZXT Kraken 240",
+    "brand": "NZXT",
+    "price": 15990,
+    "specs": [
+      "240 мм",
+      "2 × 120 мм",
+      "LCD"
+    ],
+    "image": "images/aio-05.webp",
+    "source": "https://www.dns-shop.ru/search/?q=NZXT%20Kraken%20240",
+    "available": true
+  },
+  {
+    "id": "aio-06",
+    "category": "aio",
+    "name": "Corsair iCUE H150i Elite CAPELLIX XT",
+    "brand": "Corsair",
+    "price": 22990,
+    "specs": [
+      "360 мм",
+      "3 × 120 мм",
+      "RGB"
+    ],
+    "image": "images/aio-06.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Corsair%20iCUE%20H150i%20Elite%20CAPELLIX%20XT",
+    "available": true
+  },
+  {
+    "id": "hdd-01",
+    "category": "hdd",
+    "name": "WD Blue 1 ТБ WD10EZEX",
+    "brand": "WD",
+    "price": 4990,
+    "specs": [
+      "1 ТБ",
+      "7200 об/мин",
+      "SATA III"
+    ],
+    "image": "images/hdd-01.webp",
+    "source": "https://www.dns-shop.ru/search/?q=WD%20Blue%201%20%D0%A2%D0%91%20WD10EZEX",
+    "available": true
+  },
+  {
+    "id": "hdd-02",
+    "category": "hdd",
+    "name": "Seagate BarraCuda 2 ТБ ST2000DM008",
+    "brand": "Seagate",
+    "price": 6490,
+    "specs": [
+      "2 ТБ",
+      "7200 об/мин",
+      "SATA III"
+    ],
+    "image": "images/hdd-02.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Seagate%20BarraCuda%202%20%D0%A2%D0%91%20ST2000DM008",
+    "available": true
+  },
+  {
+    "id": "hdd-03",
+    "category": "hdd",
+    "name": "Toshiba P300 3 ТБ",
+    "brand": "Toshiba",
+    "price": 7990,
+    "specs": [
+      "3 ТБ",
+      "3.5 дюйма",
+      "SATA III"
+    ],
+    "image": "images/hdd-03.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Toshiba%20P300%203%20%D0%A2%D0%91",
+    "available": true
+  },
+  {
+    "id": "hdd-04",
+    "category": "hdd",
+    "name": "WD Red Plus 4 ТБ WD40EFPX",
+    "brand": "WD",
+    "price": 11990,
+    "specs": [
+      "4 ТБ",
+      "CMR",
+      "SATA III"
+    ],
+    "image": "images/hdd-04.webp",
+    "source": "https://www.dns-shop.ru/search/?q=WD%20Red%20Plus%204%20%D0%A2%D0%91%20WD40EFPX",
+    "available": true
+  },
+  {
+    "id": "hdd-05",
+    "category": "hdd",
+    "name": "Seagate IronWolf 6 ТБ ST6000VN001",
+    "brand": "Seagate",
+    "price": 16990,
+    "specs": [
+      "6 ТБ",
+      "CMR",
+      "SATA III"
+    ],
+    "image": "images/hdd-05.webp",
+    "source": "https://www.dns-shop.ru/search/?q=Seagate%20IronWolf%206%20%D0%A2%D0%91%20ST6000VN001",
+    "available": true
+  },
+  {
+    "id": "hdd-06",
+    "category": "hdd",
+    "name": "WD Black 8 ТБ WD8002FZWX",
+    "brand": "WD",
+    "price": 24990,
+    "specs": [
+      "8 ТБ",
+      "7200 об/мин",
+      "SATA III"
+    ],
+    "image": "images/hdd-06.webp",
+    "source": "https://www.dns-shop.ru/search/?q=WD%20Black%208%20%D0%A2%D0%91%20WD8002FZWX",
+    "available": true
+  }
+];
