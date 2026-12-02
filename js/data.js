@@ -236,7 +236,7 @@ const products = [
     "category": "cpu",
     "name": "Intel Core i7-13700KF",
     "brand": "Intel",
-    "price": 31990,
+    "price": 29199,
     "specs": [
       "LGA1700",
       "16 ядер / 24 потока",
@@ -269,35 +269,37 @@ const products = [
   {
     "id": "cpu-02",
     "category": "cpu",
-    "name": "AMD Ryzen 7 5700X3D",
+    "name": "AMD Ryzen 7 5700X",
     "brand": "AMD",
-    "price": 19990,
+    "price": 14999,
     "specs": [
       "AM4",
       "8 ядер / 16 потоков",
-      "96 МБ L3"
+      "32 МБ L3"
     ],
     "image": "images/cpu-02.webp",
-    "source": "https://www.dns-shop.ru/search/?q=AMD%20Ryzen%207%205700X3D",
+    "source": "https://www.dns-shop.ru/product/characteristics/96054164afeaed20/processor-amd-ryzen-7-5700x-oem/",
     "available": true,
     "details": {
       "Общие сведения": {
         "Производитель": "AMD",
-        "Модель": "AMD Ryzen 7 5700X3D"
+        "Модель": "AMD Ryzen 7 5700X"
       },
       "Процессор": {
         "Сокет": "AM4",
         "Архитектура": "Zen 3",
         "Количество ядер": "8",
         "Количество потоков": "16",
-        "Кэш L3": "96 МБ",
-        "Базовая частота": "3 ГГц",
-        "Максимальная частота": "4.1 ГГц",
-        "Базовая мощность / TDP": "105 Вт",
-        "Встроенная графика": "Нет"
+        "Кэш L3": "32 МБ",
+        "Базовая частота": "3.4 ГГц",
+        "Максимальная частота": "4.6 ГГц",
+        "Базовая мощность / TDP": "65 Вт",
+        "Встроенная графика": "Нет",
+        "Кэш L2": "4 МБ"
       },
       "Оперативная память": {
-        "Тип памяти": "DDR4"
+        "Тип памяти": "DDR4",
+        "Максимальная скорость памяти": "3200 МТ/с"
       }
     }
   },
@@ -306,7 +308,7 @@ const products = [
     "category": "cpu",
     "name": "Intel Core i9-14900KF",
     "brand": "Intel",
-    "price": 46990,
+    "price": 45299,
     "specs": [
       "LGA1700",
       "24 ядра / 32 потока",
@@ -345,7 +347,7 @@ const products = [
     "category": "cpu",
     "name": "AMD Ryzen 7 7800X3D",
     "brand": "AMD",
-    "price": 38990,
+    "price": 27999,
     "specs": [
       "AM5",
       "8 ядер / 16 потоков",
@@ -380,7 +382,7 @@ const products = [
     "category": "cpu",
     "name": "AMD Ryzen 7 9800X3D",
     "brand": "AMD",
-    "price": 49990,
+    "price": 41299,
     "specs": [
       "AM5",
       "8 ядер / 16 потоков",
@@ -415,7 +417,7 @@ const products = [
     "category": "cpu",
     "name": "AMD Ryzen 9 9950X3D",
     "brand": "AMD",
-    "price": 74990,
+    "price": 64999,
     "specs": [
       "AM5",
       "16 ядер / 32 потока",
