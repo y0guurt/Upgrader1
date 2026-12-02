@@ -5,7 +5,7 @@ const products = [
     "category": "gpu",
     "name": "GeForce RTX 3060 GIGABYTE GAMING OC",
     "brand": "GIGABYTE",
-    "price": 28990,
+    "price": 54999,
     "specs": [
       "12 ГБ GDDR6",
       "192 бит",
@@ -42,7 +42,7 @@ const products = [
     "category": "gpu",
     "name": "MSI GeForce RTX 4060 VENTUS 2X BLACK OC",
     "brand": "MSI",
-    "price": 32990,
+    "price": 29999,
     "specs": [
       "8 ГБ GDDR6",
       "128 бит",
@@ -88,7 +88,7 @@ const products = [
     "category": "gpu",
     "name": "Palit GeForce RTX 4060 Ti Dual",
     "brand": "Palit",
-    "price": 44990,
+    "price": 44000,
     "specs": [
       "8 ГБ GDDR6",
       "128 бит",
@@ -125,7 +125,7 @@ const products = [
     "category": "gpu",
     "name": "GIGABYTE GeForce RTX 4070 SUPER WINDFORCE OC",
     "brand": "GIGABYTE",
-    "price": 69990,
+    "price": 135000,
     "specs": [
       "12 ГБ GDDR6X",
       "192 бит",
@@ -162,7 +162,7 @@ const products = [
     "category": "gpu",
     "name": "MSI GeForce RTX 5070 VENTUS 2X OC",
     "brand": "MSI",
-    "price": 74990,
+    "price": 139900,
     "specs": [
       "12 ГБ GDDR7",
       "192 бит",
@@ -199,7 +199,7 @@ const products = [
     "category": "gpu",
     "name": "Palit GeForce RTX 5080 GamingPro",
     "brand": "Palit",
-    "price": 139990,
+    "price": 269999,
     "specs": [
       "16 ГБ GDDR7",
       "256 бит",
