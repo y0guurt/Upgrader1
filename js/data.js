@@ -93,16 +93,16 @@ const products = [
   {
     "id": "cpu-01",
     "category": "cpu",
-    "name": "AMD Ryzen 5 5600",
-    "brand": "AMD",
-    "price": 8990,
+    "name": "Intel Core i7-13700KF",
+    "brand": "Intel",
+    "price": 31990,
     "specs": [
-      "AM4",
-      "6 ядер / 12 потоков",
-      "65 Вт"
+      "LGA1700",
+      "16 ядер / 24 потока",
+      "125 Вт"
     ],
     "image": "images/cpu-01.webp",
-    "source": "https://www.dns-shop.ru/search/?q=AMD%20Ryzen%205%205600",
+    "source": "https://www.dns-shop.ru/search/?q=Intel%20Core%20i7-13700KF",
     "available": true
   },
   {
