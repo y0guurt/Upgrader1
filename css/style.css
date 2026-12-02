@@ -55,10 +55,10 @@
 
 /* Brighter green product halo: shared by all catalog and thumbnail views. */
 img[src$=".webp"] {
-  filter: drop-shadow(0 0 2px rgba(37,255,15,.95)) drop-shadow(0 0 5px rgba(25,255,0,.76)) drop-shadow(0 0 10px rgba(24,235,0,.40));
+  filter: drop-shadow(0 0 2px rgba(32,220,15,.80)) drop-shadow(0 0 5px rgba(22,210,0,.60)) drop-shadow(0 0 10px rgba(20,190,0,.30));
 }
 .cart-thumb img[src$=".webp"], .search-suggestions__thumb img[src$=".webp"] {
-  filter: drop-shadow(0 0 1px rgba(37,255,15,.95)) drop-shadow(0 0 3px rgba(25,255,0,.72));
+  filter: drop-shadow(0 0 1px rgba(32,220,15,.80)) drop-shadow(0 0 3px rgba(22,210,0,.56));
 }
 
 /* Image loading fix */
