@@ -1,1 +1,1 @@
-Добавьте фотографии категорий в формате WebP: gpu.webp, cpu.webp, case.webp, ram.webp, mb.webp, psu.webp, ssd.webp, air.webp, aio.webp, hdd.webp. Рекомендуемый размер 640 × 400 px. До добавления фото отображается сокращение категории.
+Иконки SVG встроены в проект. Для замены на фотографии добавьте WebP: gpu.webp, cpu.webp, case.webp, ram.webp, mb.webp, psu.webp, ssd.webp, air.webp, aio.webp, hdd.webp. Размер 640 × 400 px. При наличии фото иконка скрывается автоматически.
