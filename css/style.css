@@ -68,3 +68,11 @@
 .footer-showroom__button{margin-top:8px;min-width:220px}
 @media(max-width:1024px){.footer-extended__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.footer-extended__grid{grid-template-columns:1fr}.footer-showroom__button,.footer-column a{width:100%}.footer-socials a{min-width:0;flex:1}}
+
+/* Targeted catalog and footer adjustments */
+body[data-page="catalog.html"] .product-card__media img{transition:transform .25s ease;transform-origin:center}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){body[data-page="catalog.html"] .product-card:hover .product-card__media img{transform:scale(1.07)}}
+.footer-brand__title .logo{color:var(--text);font-size:25px}
+.footer-brand__title .logo span{color:var(--accent)}
+.footer-icon{width:18px;height:18px;flex:0 0 18px;color:var(--accent);margin-top:3px}
+#about,#advantages{scroll-margin-top:155px}
