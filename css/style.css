@@ -76,3 +76,18 @@ body[data-page="catalog.html"] .product-card__media img{transition:transform .25
 .footer-brand__title .logo span{color:var(--accent)}
 .footer-icon{width:18px;height:18px;flex:0 0 18px;color:var(--accent);margin-top:3px}
 #about,#advantages{scroll-margin-top:155px}
+
+/* Support tab and header subtitle */
+.site-header__top .logo small{padding-left:12px}
+.site-nav{flex-wrap:wrap;row-gap:8px}
+.support-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0 32px}
+.support-topics .panel{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.support-topics .panel h2{font-size:21px}
+.support-topics .panel .button{margin-top:auto}
+.support-faq details{border-top:1px solid var(--line);padding:16px 0}
+.support-faq summary{cursor:pointer;color:var(--text);font-weight:650}
+.support-faq summary:hover,.support-faq details[open] summary{color:var(--accent)}
+.support-faq details p{margin:12px 0 0}
+#request-form{scroll-margin-top:155px}
+@media(max-width:850px){.support-topics{grid-template-columns:1fr}}
+@media(max-width:650px){.site-nav{column-gap:18px}.site-header__top .logo small{padding-left:9px}}
