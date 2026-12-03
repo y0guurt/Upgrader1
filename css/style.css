@@ -131,3 +131,9 @@ body[data-page="index.html"] .hero .chip__inner{background:linear-gradient(135de
 body[data-page="index.html"] .hero__code{color:#a0b694}
 body[data-page="index.html"] .hero .button:not(.button--ghost):hover{background:#ccef97;border-color:#ccef97;box-shadow:0 0 16px #abf2571d}
 body[data-page="index.html"] .hero .button--ghost:hover{background:#293729}
+
+/* Specification help: consistent soft green, including hover and focus. */
+.spec-help-dialog{--accent:#9fd85c}
+.spec-help-dialog h2{color:var(--accent)}
+.spec-help-dialog .button,.spec-help-dialog .button:hover,.spec-help-dialog .button:focus-visible,.spec-help-dialog .button:active{background:var(--accent);border-color:var(--accent);color:#10190b;box-shadow:none}
+.spec-help-dialog .button:hover{filter:brightness(.96)}
