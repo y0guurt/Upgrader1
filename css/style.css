@@ -121,13 +121,13 @@ body[data-page="catalog.html"] .product-card__media{background:radial-gradient(e
 /* Match the checkout CTA to the other green buttons. */
 .footer-column a.footer-showroom__button, .footer-column a.footer-showroom__button:hover, .footer-column a.footer-showroom__button:focus-visible, .footer-column a.footer-showroom__button:active{color:#10190b}
 
-/* Home hero only: muted green, neutral graphite surfaces. */
-body[data-page="index.html"] .hero{--accent:#a9c887;background:radial-gradient(ellipse at 82% 50%,#202c23 0%,transparent 60%),#151817;border-color:#323d34}
-body[data-page="index.html"] .hero__art{background:repeating-linear-gradient(0deg,transparent 0 29px,#a9c88709 30px),repeating-linear-gradient(90deg,transparent 0 29px,#a9c88709 30px)}
-body[data-page="index.html"] .hero .chip{background:#171d19;border-color:#718b63;box-shadow:0 0 40px #71915c25,0 0 0 12px #29332a,0 0 0 14px #4c5d46}
-body[data-page="index.html"] .hero .chip:before{background:repeating-linear-gradient(90deg,#63795a 0 4px,transparent 4px 15px)}
-body[data-page="index.html"] .hero .chip:after{background:repeating-linear-gradient(0deg,#63795a 0 4px,transparent 4px 15px)}
-body[data-page="index.html"] .hero .chip__inner{background:linear-gradient(135deg,#29352b,#141917);border-color:#495b44}
-body[data-page="index.html"] .hero__code{color:#93a68e}
-body[data-page="index.html"] .hero .button:not(.button--ghost):hover{background:#bfd5a5;border-color:#bfd5a5;box-shadow:0 0 18px #a9c88720}
-body[data-page="index.html"] .hero .button--ghost:hover{background:#252e25}
+/* Home hero only: balanced green, graphite surfaces. */
+body[data-page="index.html"] .hero{--accent:#b0e477;background:radial-gradient(ellipse at 82% 50%,#253528 0%,transparent 60%),#131815;border-color:#3b4c39}
+body[data-page="index.html"] .hero__art{background:repeating-linear-gradient(0deg,transparent 0 29px,#b0e47709 30px),repeating-linear-gradient(90deg,transparent 0 29px,#b0e47709 30px)}
+body[data-page="index.html"] .hero .chip{background:#171d19;border-color:#82a665;box-shadow:0 0 40px #86bd5438,0 0 0 12px #303e2b,0 0 0 14px #5a7548}
+body[data-page="index.html"] .hero .chip:before{background:repeating-linear-gradient(90deg,#749456 0 4px,transparent 4px 15px)}
+body[data-page="index.html"] .hero .chip:after{background:repeating-linear-gradient(0deg,#749456 0 4px,transparent 4px 15px)}
+body[data-page="index.html"] .hero .chip__inner{background:linear-gradient(135deg,#30432b,#141b15);border-color:#5b7549}
+body[data-page="index.html"] .hero__code{color:#a0b694}
+body[data-page="index.html"] .hero .button:not(.button--ghost):hover{background:#c6ef99;border-color:#c6ef99;box-shadow:0 0 18px #b0e47720}
+body[data-page="index.html"] .hero .button--ghost:hover{background:#293729}
