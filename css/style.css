@@ -117,3 +117,6 @@ img[src$=".webp"] {
 /* Catalog photo background and persistent navigation */
 body[data-page="catalog.html"] .product-card__media{background:radial-gradient(ellipse at 50% 50%,#263e29 0%,#19291c 43%,#0d120e 83%)}
 .site-nav a[href="support.html"]{display:inline-flex!important;visibility:visible!important;opacity:1!important;flex-shrink:0}
+
+/* Match the checkout CTA to the other green buttons. */
+.footer-column a.footer-showroom__button, .footer-column a.footer-showroom__button:hover, .footer-column a.footer-showroom__button:focus-visible, .footer-column a.footer-showroom__button:active{color:#10190b}
